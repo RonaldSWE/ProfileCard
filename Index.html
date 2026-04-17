@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Style.css">
+  <title>Profile Card</title>
+</head>
+
+<body>
+  <article data-testid="test-profile-card">
+
+    <div class="container">
+
+      <!-- IMAGE -->
+      <figure>
+        <img src="Ronald.jpg" alt="Portrait of Ronald Okuk" data-testid="test-user-avatar" />
+      </figure>
+
+      <!-- CONTENT -->
+      <div>
+
+        <h2 data-testid="test-user-name">Ronald Okuk</h2>
+
+        <p data-testid="test-user-bio">
+          Passionate fullstack developer focused on building accessible, responsive, and interactive user interfaces and
+          stable API's.
+        </p>
+
+        <p class="time" id="time" aria-live="polite" data-testid="test-user-time">
+        </p>
+
+        <nav data-testid="test-user-social-links">
+          <a href="https://x.com/OkukRonald35390" target="_blank" rel="noopener noreferrer"
+            data-testid="test-user-social-twitter">X(formally Twitter)</a>
+          <a href="https://github.com/ronaldSWE" target="_blank" rel="noopener noreferrer"
+            data-testid="test-user-social-github">GitHub</a>
+        </nav>
+
+        <section data-testid="test-user-hobbies">
+          <h3>Hobbies</h3>
+          <ul>
+            <li>Building Fullstack projects</li>
+            <li>Watching tech tutorials</li>
+            <li>Listening to Phonks(brazilian music)</li>
+            <li>Playing Football or Soccer</li>
+          </ul>
+        </section>
+
+        <section data-testid="test-user-dislikes">
+          <h3>Dislikes</h3>
+          <ul>
+            <li>Unresponsive designs</li>
+            <li>Messy code</li>
+            <li>Slow performance</li>
+            <li>Bad user experience</li>
+            <li>Bad customer service</li>
+          </ul>
+        </section>
+
+      </div>
+    </div>
+
+  </article>
+
+  <script src="Script.js"></script>
+</body>
+
+</html>
